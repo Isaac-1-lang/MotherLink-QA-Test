@@ -138,6 +138,9 @@
 #         else:
 #             print("\nAmahitamo ntakwiye, ongera ugerageze.\n")
 
+import utils.http_session
+import utils.transport
+import utils.session
 from google.adk.agents.llm_agent import Agent
 from langchain_community.vectorstores import FAISS
 from langchain_huggingface import HuggingFaceEmbeddings
